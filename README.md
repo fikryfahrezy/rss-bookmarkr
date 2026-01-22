@@ -164,8 +164,8 @@ make test_e2e_teardown
 
 ## Demo
 
-https://github.com/user-attachments/assets/c49455fd-74fb-4da5-9d5a-5c306c0b7e5b
+https://github.com/user-attachments/assets/e98816d8-fbc9-4bbb-bf90-1503fd1398d4
 
-https://github.com/user-attachments/assets/1d946bb1-f023-4599-922f-0a7c363705bb
+https://github.com/user-attachments/assets/db5f955e-b565-4b03-a13c-a67fe1ac77c3
 
-https://github.com/user-attachments/assets/8782d765-b4eb-4353-8d1b-3458ab3913da
+https://github.com/user-attachments/assets/6a1afd0d-8b70-4175-849b-983d576a5f77
