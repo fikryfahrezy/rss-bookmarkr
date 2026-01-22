@@ -1,0 +1,6 @@
+{
+  "connection": "Userid=postgres;Password=mypassword;Host=localhost;Port=5432;Database=postgres;Pooling=true;MinPoolSize=0;MaxPoolSize=100;ConnectionLifetime=0;",
+  "migrations": "./migrations",
+  "tableName": "migration",
+  "driver": "postgres"
+}
